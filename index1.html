@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borang Hubungi</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            padding:40px;
+        }
+
+        .container{
+            max-width:500px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            margin-bottom:15px;
+            border:1px solid #ccc;
+            border-radius:6px;
+            box-sizing:border-box;
+        }
+
+        button{
+            background:#007bff;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+
+        .response{
+            margin-top:20px;
+            padding:15px;
+            background:#e8f5e9;
+            border-radius:6px;
+        }
+
+        .error{
+            margin-top:20px;
+            padding:15px;
+            background:#ffebee;
+            color:#c62828;
+            border-radius:6px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Borang Hubungi</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="nama" placeholder="Masukkan nama" required>
+
+        <input type="email" id="emel" placeholder="Masukkan e-mel" required>
+
+        <textarea id="mesej" rows="5" placeholder="Masukkan mesej" required></textarea>
+
+        <button type="submit">Hantar</button>
+
+    </form>
+
+    <div id="output"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
